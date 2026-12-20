@@ -6,6 +6,7 @@ Lokales Single-File-HTML-Tool zum Bearbeiten von **Book-Catalogue-Backups** (`.b
 
 - **Direkt im Browser öffnen:** [BookCatalogueTool.html](https://raw.githubusercontent.com/ruroell/BockCatalogueTool/main/BookCatalogueTool.html) (Rechtsklick → „Speichern unter") oder Datei aus diesem Repo herunterladen (`Code` → `Download ZIP`) und lokal öffnen
 - **Live-Version (GitHub Pages):** https://ruroell.github.io/BockCatalogueTool/BookCatalogueTool.html
+- **English version:** [BookCatalogueTool.en.html](https://raw.githubusercontent.com/ruroell/BockCatalogueTool/main/BookCatalogueTool.en.html) (UI in English; German original is the master branch file)
 - Backup (`.bcbk`) per Drag & Drop oder Klick laden → Bücher bearbeiten → „Archiv herunterladen" exportiert ein kompatibles `.bcbk`
 
 Alles läuft **lokal im Browser** — die Datei wird nicht hochgeladen. Ausnahme: Metadaten-Abfragen (Google Books, DNB SRU, lobid, Open Library) und — falls kein lokaler `vendor/`-Ordner existiert — CDN-Fallback für die Bibliotheken.
